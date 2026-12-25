@@ -83,7 +83,19 @@ ollama run llama3.2:1b
 ```bash
 streamlit run app.py
 ```
+## Application Screenshots
 
+### Dashboard
+![DataSage Dashboard](screenshots/dashboard.png)
+
+### Data Analysis
+![Data Analysis](screenshots/analysis.png)
+
+### Data Visualisation
+![Data Visualisation](screenshots/visualisation.png)
+
+### AI Assistant
+![AI Assistant](screenshots/ai-assistant.png)
 ## Sample Dataset
 
 The project includes `sample_sales.csv` to test the data analysis and visualisation features.
