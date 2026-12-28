@@ -1,29 +1,33 @@
-# DataSage – AI Data Analyst
+# 📊 DataSage – AI Data Analyst
 
-**DataSage** is an AI-powered data analysis application built using Python. It helps users upload datasets, explore data, generate visualisations, identify data quality issues, and ask questions about their data using a local AI model.
+**DataSage** is an AI-powered data analysis application built using Python. It enables users to upload datasets, explore statistical information, generate visualisations, identify data quality issues, and ask questions about their data using a locally running Large Language Model (LLM).
 
-## Features
+The project combines traditional data analysis techniques with local AI integration to make data exploration easier and more accessible.
+
+## ✨ Features
 
 - **Dataset Upload:** Supports CSV and Excel files.
-- **Data Preview:** View uploaded datasets easily.
-- **Statistical Analysis:** Get descriptive statistics and dataset summaries.
-- **Interactive Visualisations:** Generate charts to understand data.
+- **Data Preview:** View uploaded datasets.
+- **Statistical Analysis:** Generate descriptive statistics and dataset summaries.
+- **Data Visualisation:** Create charts to understand data patterns.
 - **Data Quality Checker:** Identify missing values and potential data issues.
-- **Automatic Insights:** Discover useful information from datasets.
-- **AI Assistant:** Ask questions about your data using a locally running LLM.
-- **Downloadable Reports:** Export statistical reports as CSV files.
-- **Interactive Dashboard:** Explore features through a user-friendly interface.
+- **Automatic Insights:** Discover useful information from numerical columns.
+- **AI Assistant:** Ask questions about datasets using a local LLM.
+- **Downloadable Reports:** Export statistical analysis reports as CSV files.
+- **Interactive Dashboard:** Navigate through different analysis features using a user-friendly interface.
 
-## Technologies Used
+## 🛠️ Technologies Used
 
-- Python
-- Streamlit
-- Pandas
-- Plotly
-- Ollama
-- Llama 3.2 (1B)
+| Technology | Purpose |
+|---|---|
+| Python | Core programming language |
+| Streamlit | Interactive web application |
+| Pandas | Data processing and analysis |
+| Ollama | Local LLM integration |
+| Llama 3.2 (1B) | Local AI language model |
+| OpenPyXL | Excel file support |
 
-## Project Structure
+## 📁 Project Structure
 
 ```text
 DataSage/
@@ -33,10 +37,16 @@ DataSage/
 ├── sample_sales.csv
 ├── requirements.txt
 ├── README.md
-└── .gitignore
+├── .gitignore
+│
+└── screenshots/
+    ├── dashboard.png
+    ├── analysis.png
+    ├── visualisation.png
+    └── ai-assistant.png
 ```
 
-## Installation and Setup
+## 🚀 Installation and Setup
 
 ### 1. Clone the repository
 
@@ -58,10 +68,10 @@ py -m venv .venv
 
 ### 4. Activate the environment
 
-Windows:
+For Windows Command Prompt:
 
-```bash
-.venv\Scripts\activate
+```cmd
+.venv\Scripts\activate.bat
 ```
 
 ### 5. Install dependencies
@@ -70,20 +80,31 @@ Windows:
 pip install -r requirements.txt
 ```
 
-### 6. Install and start Ollama
+### 6. Install Ollama and download the AI model
 
-Install Ollama, then download the model:
+Install Ollama from its official website:
+
+https://ollama.com/
+
+Download the model:
 
 ```bash
 ollama run llama3.2:1b
 ```
 
-### 7. Run the application
+Keep Ollama available while using the application.
+
+### 7. Run DataSage
+
+Open another terminal in the project folder, activate the virtual environment, and run:
 
 ```bash
 streamlit run app.py
 ```
-## Application Screenshots
+
+The application will open in your browser.
+
+## 📸 Application Screenshots
 
 ### Dashboard
 ![DataSage Dashboard](screenshots/dashboard.png)
@@ -96,18 +117,30 @@ streamlit run app.py
 
 ### AI Assistant
 ![AI Assistant](screenshots/ai-assistant.png)
-## Sample Dataset
 
-The project includes `sample_sales.csv` to test the data analysis and visualisation features.
+## 🧠 How the AI Assistant Works
 
-## Future Improvements
+DataSage combines rule-based data analysis with local LLM integration.
+
+- Common analytical questions are answered using Pandas calculations.
+- Other questions are sent to the locally running Llama 3.2 model through Ollama.
+- Dataset information and a statistical summary are provided as context to the AI model.
+
+This approach helps provide accurate results for supported calculations while allowing natural-language interaction.
+
+## 📂 Sample Dataset
+
+The project includes `sample_sales.csv`, which can be used to test dataset uploads, statistical calculations, visualisations, and AI-assisted analysis.
+
+## 🔮 Future Improvements
 
 - More advanced AI-powered data analysis.
 - Support for additional file formats.
 - Improved automated insights.
 - Enhanced data visualisation options.
+- More flexible natural-language query handling.
 
-## Author
+## 👩‍💻 Author
 
 **Bhavya Dosapati**
 
